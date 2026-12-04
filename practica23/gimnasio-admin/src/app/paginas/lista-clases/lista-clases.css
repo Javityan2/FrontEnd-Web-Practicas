@@ -1,0 +1,28 @@
+.buscador {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+  flex-wrap: wrap;
+}
+
+.buscador input {
+  flex: 1 1 16rem;
+  min-width: 0;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--borde, #dce3eb);
+  border-radius: 0.75rem;
+  background: white;
+  color: inherit;
+  font: inherit;
+}
+
+.buscador input:focus-visible {
+  outline: 3px solid #8dc63f;
+  outline-offset: 2px;
+}
+
+.buscador__estado {
+  min-width: 5.5rem;
+  color: #526277;
+}

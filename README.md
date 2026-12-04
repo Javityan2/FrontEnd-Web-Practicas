@@ -86,3 +86,7 @@
 
 [Ver código, respuestas y evidencias](practica22/README.md)
 
+## Práctica 23 — El buscador con RxJS
+
+[Ver código, respuestas y evidencias](practica23/README.md)
+
