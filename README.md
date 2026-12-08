@@ -90,3 +90,7 @@
 
 [Ver código, respuestas y evidencias](practica23/README.md)
 
+## Práctica 24 — El gimnasio instalable: PWA
+
+[Ver código, respuestas y evidencias](practica24/README.md)
+
