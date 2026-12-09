@@ -94,3 +94,7 @@
 
 [Ver código, respuestas y evidencias](practica24/README.md)
 
+## Práctica 25 — El gimnasio de bolsillo: React Native y APK
+
+[Ver código, respuestas y evidencias](practica25/README.md)
+
