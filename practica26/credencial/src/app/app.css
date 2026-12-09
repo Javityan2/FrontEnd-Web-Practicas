@@ -1,0 +1,10 @@
+:host { display: block; }
+ion-content { --background: #f4f7fa; }
+.contenido { max-width: 560px; margin: 0 auto; padding: 8px 0 24px; }
+.marca { color: #0f2233; font-size: 20px; font-weight: 750; margin: 8px 0 16px; }
+.ayuda { color: #526579; line-height: 1.5; }
+ion-list { border-radius: 12px; margin-bottom: 20px; }
+ion-card { margin: 16px 0; border-top: 6px solid var(--ion-color-primary); }
+ion-card h1 { overflow-wrap: anywhere; }
+ion-avatar { background: #e3f4fc; }
+ion-avatar img { object-fit: cover; }

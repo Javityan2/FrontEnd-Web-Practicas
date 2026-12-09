@@ -98,3 +98,7 @@
 
 [Ver código, respuestas y evidencias](practica25/README.md)
 
+## Práctica 26 — Mi credencial: Ionic, Capacitor y APK
+
+[Ver código, respuestas y evidencias](practica26/README.md)
+
